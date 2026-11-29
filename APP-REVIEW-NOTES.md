@@ -68,4 +68,4 @@ The interface is available in English and Indonesian. Speech recognition is
 English-only by design, and the app tells players to ask and answer in English.
 
 CONTACT
-[your name] — [your email]
+Pafras — pafras.prayogo@gmail.com
