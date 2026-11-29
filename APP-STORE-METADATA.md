@@ -11,7 +11,7 @@ Decisions to confirm are marked **DECIDE**.
 
 ### Name (30)
 ```
-SussMeter: Truth or Lie
+SussMeter : Truth Detector
 ```
 
 ### Subtitle (30)
@@ -62,7 +62,7 @@ truth or lie,party,friends,liar,sus,quiz,game night,pulse,group,icebreaker,quest
 
 ### Name (30)
 ```
-SussMeter: Jujur atau Bohong
+SussMeter : Truth Detector
 ```
 
 ### Subtitle (30)
@@ -125,10 +125,12 @@ jujur atau bohong,pesta,teman,bohong,sus,kuis,game seru,denyut nadi,kelompok,ice
 
 ## Choices worth a second look
 
-- **"Lie detector" is left out of the keywords and the description on
-  purpose.** The app says it is not one, and putting the phrase in the
-  listing invites a "misleading claims" review. It appears only in the
-  disclaimer, where it is negated.
+- **The name is "SussMeter : Truth Detector" (decided).** The word
+  "Detector" is the one thing a reviewer could read as a real accuracy claim,
+  so everything else in the listing says the opposite: the description ends
+  with the entertainment-only disclaimer, the keywords avoid "lie detector",
+  and the review notes call the name playful branding. If App Review pushes
+  back on the name, the fallback is "SussMeter: Truth or Lie".
 - **Age rating questionnaire.** Answer it honestly. Players type a name and
   take a photo, and the asker's spoken question is transcribed and sent to the
   others in the room. If the form asks about user-generated content or

@@ -10,6 +10,12 @@ answers a question out loud and the app shows a playful "sus meter". It is
 ENTERTAINMENT ONLY and is not a lie detector; the app says so on screen. No
 result is presented as truth, diagnosis, or fact about a person.
 
+ABOUT THE NAME
+"Truth Detector" in the app name is playful party-game branding, like a
+"mood ring" or a fortune-teller game. The app does not claim to detect
+anything: the on-screen disclaimer and the App Store description both state it
+is for entertainment only.
+
 TESTING WITH ONE DEVICE
 The game is designed for several phones in the same room, but it is fully
 playable on a single device, so no second device is needed to review it:
