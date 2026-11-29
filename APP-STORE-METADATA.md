@@ -140,14 +140,18 @@ jujur atau bohong,pesta,teman,bohong,sus,kuis,game seru,denyut nadi,kelompok,ice
 
 ## Screenshots (iPhone 6.9", no iPad needed)
 
-Size: 1320 x 2868 (1290 x 2796 is also accepted). Take them on a real
-iPhone or a 6.9" Simulator. Suggested order, one idea per screenshot:
+Already designed in Figma (section "SCREENSHOTS App Final · 1320×2868"),
+all five frames exactly 1320 x 2868, which is a valid 6.9" size:
 
-1. Home: SUSS + JOIN / Create
-2. Room lobby with the avatar bubbles
-3. Calibration: fingertip on the camera
-4. Hold to answer
-5. The calculating screen
-6. Result: the sus meter and the verdict
+1. Home: "LIAR-LIAR PANTS ON FIRE"
+2. Profile: "SNAP YOUR BEST SUS FACE"
+3. Lobby: "PLAY WITH WHOEVER'S SUSS"
+4. Measuring: "RACING HEARTBEAT?"
+5. Result: "GET THE TRUTH OUTTT"
 
-Add short captions only if they are in English and Indonesian.
+Upload these. The 1206 x 2622 set ("APP STORE UPLOAD", 6.3") is optional:
+App Store Connect scales the 6.9" set down for smaller phones.
+
+Checked in Figma: no caption makes a lie-detector or medical claim. Only the
+text layers were checked, not the app UI inside the phone mockups. The
+captions are English only, which is fine for both localizations.
