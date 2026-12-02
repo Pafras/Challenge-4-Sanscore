@@ -11,6 +11,16 @@ lie detector**, and the app says so.
 
 ---
 
+<p align="center">
+  <img src="Design/app-store-screenshots/screenshot-1-home.jpg" alt="Home" width="19%">
+  <img src="Design/app-store-screenshots/screenshot-2-profile.jpg" alt="Profile" width="19%">
+  <img src="Design/app-store-screenshots/screenshot-3-lobby.jpg" alt="Lobby" width="19%">
+  <img src="Design/app-store-screenshots/screenshot-4-measuring.jpg" alt="Measuring" width="19%">
+  <img src="Design/app-store-screenshots/screenshot-5-result.jpg" alt="Result" width="19%">
+</p>
+
+---
+
 # Sanscore — Tech Report
 
 ## 1. Present Your Team
@@ -38,8 +48,6 @@ Watch to read pulses.
 ---
 
 ## 3. The Exploration Log
-
-![Search banner](Design/app-store-banners/search-3840x2560.jpg)
 
 *(What we actually did.)*
 
@@ -105,8 +113,6 @@ Watch to read pulses.
 ---
 
 ## App / Game Addendum
-
-![SussMeter screens](Design/app-store-banners/universal-5244x2950.jpg)
 
 - **Built with:** SwiftUI, Apple's speech-to-text, the camera + flash for heart
   rate, Apple's on-phone AI, and a direct phone-to-phone connection. No outside
