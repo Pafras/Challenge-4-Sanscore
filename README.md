@@ -1,5 +1,7 @@
 # Sanscore
 
+![SussMeter — get the truth outttt](Design/app-store-banners/header-3840x1646.jpg)
+
 Apple Developer Academy — Challenge 4.
 
 **Sanscore** (a.k.a. *SussMeter*) is a **party game for your phone**. One player
@@ -36,6 +38,8 @@ Watch to read pulses.
 ---
 
 ## 3. The Exploration Log
+
+![Search banner](Design/app-store-banners/search-3840x2560.jpg)
 
 *(What we actually did.)*
 
@@ -101,6 +105,8 @@ Watch to read pulses.
 ---
 
 ## App / Game Addendum
+
+![SussMeter screens](Design/app-store-banners/universal-5244x2950.jpg)
 
 - **Built with:** SwiftUI, Apple's speech-to-text, the camera + flash for heart
   rate, Apple's on-phone AI, and a direct phone-to-phone connection. No outside
